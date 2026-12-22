@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SAHAAYA - Women Support & Awareness Portal
 
 SAHAAYA is a public women support and awareness portal built with React and Express/MongoDB. Public visitors can search rights, schemes, helplines and support organizations. Administrators can securely manage resource records.
@@ -149,3 +150,6 @@ The initial implementation prompt requested a complete professional MERN SAHAAYA
 - Set `VITE_API_URL` to the deployed API base URL.
 - Set `JWT_SECRET`, `CLIENT_URL`, and seed credentials only through hosting environment settings.
 - Never deploy `.env`, node_modules or the built `node_modules` directory.
+=======
+# SAHAAYA-Women-Support-Portal
+>>>>>>> da1b92f72bb9c80a9da6c2e449c9978a7030c14b
