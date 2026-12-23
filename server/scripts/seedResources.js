@@ -75,7 +75,6 @@ const resources = [
 
 const seedResources = async () => {
   await connectDB();
-  await Resource.deleteMany({});
   await Resource.insertMany(resources);
   console.log(`Seeded ${resources.length} resources`);
   process.exit(0);
