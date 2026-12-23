@@ -88,7 +88,6 @@ export default function Layout() {
               <option value="ta">தமிழ்</option>
               <option value="te">తెలుగు</option>
               <option value="hi">हिन्दी</option>
-              <option value="te">తెలుగు</option>
             </select>
           </label>
         </nav>
